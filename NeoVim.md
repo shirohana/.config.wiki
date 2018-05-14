@@ -1,6 +1,3 @@
-NeoVim
-======
-
 #### Getting started
 - [Installation](#installation)
 
