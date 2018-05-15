@@ -1,7 +1,7 @@
-#### Getting started
+### Getting started
 - [Installation](https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Getting-started#install-neovim)
 
-#### Plugins
+### Plugins
 - [Plugin Manager](https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Plugins)
 - [Appearance](https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Plugins#appearance)
 - [File Navigating](https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Plugins#file-navigating)
@@ -10,7 +10,7 @@
 - [Utilities](https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Plugins#utilities)
 - [Languages](https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Plugins#languages)
 
-#### Key Mappings
+### Key Mappings
 - [Generic](https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Key-Mappings#generic)
 - [Moving](https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Key-Mappings#moving)
 - [Editing](https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Key-Mappings#editing)
@@ -18,7 +18,7 @@
 - [Window](https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Key-Mappings#window)
 - [Tabpage](https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Key-Mappings#tabpage)
 
-#### Plugin Key Mappings
+### Plugin Key Mappings
 - [Airline](https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Plugin-Key-Mappings#airline)
 - [AutoPairs](https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Plugin-Key-Mappings#autopairs)
 - [Commentary](https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Plugin-Key-Mappings#commentary)
@@ -37,5 +37,5 @@
 - [UndoTree](https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Plugin-Key-Mappings#undotree)
 - [FileType: Markdown](https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Plugin-Key-Mappings#filetype-markdown)
 
-#### Clean up
+### Clean up
 - [Uninstall](https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Clean-up#uninstall)
