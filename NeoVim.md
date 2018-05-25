@@ -38,7 +38,7 @@
 - [FileType: Markdown](https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Plugin-Key-Mappings#filetype-markdown)
 
 ### Abbreviations
-- [Command Abbreviations](https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Abbreviations)
+- [Command Abbreviations](https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Abbreviations#command-abbreviations)
 
 ### Clean up
 - [Uninstall](https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Clean-up#uninstall)
