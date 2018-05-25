@@ -38,6 +38,10 @@
 - [UndoTree](https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Plugin-Key-Mappings#undotree)
 - [FileType: Markdown](https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Plugin-Key-Mappings#filetype-markdown)
 
+### Commands
+- [Terminal Commands](https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Commands#terminal-commands)
+- [Helper Commands](https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Commands#helper-commands)
+
 ### Abbreviations
 - [Command Abbreviations](https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Abbreviations#command-abbreviations)
 
