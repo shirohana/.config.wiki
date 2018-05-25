@@ -63,3 +63,8 @@ Alias                            | To
 | v   | <kbd>Opt-Shift-q</kbd> | Close current tab
 | v   | <kbd>Opt-Shift-[</kbd> | Switch to previous tab
 | v   | <kbd>Opt-Shift-]</kbd> | Switch to next tab
+
+### Terminal
+| T   | Keystroke     | Action
+| :-: | ---------     | ------
+| v   | <kbd>⌃l</kbd> | Enter `-- NORMAL --` from `-- TERMINAL --`
