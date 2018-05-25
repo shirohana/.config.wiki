@@ -17,6 +17,7 @@
 - [Buffer](https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Key-Mappings#buffer)
 - [Window](https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Key-Mappings#window)
 - [Tabpage](https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Key-Mappings#tabpage)
+- [Terminal](https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Key-Mappings#terminal)
 
 ### Plugin Key Mappings
 - [Airline](https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Plugin-Key-Mappings#airline)
