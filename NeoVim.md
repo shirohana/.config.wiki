@@ -37,5 +37,8 @@
 - [UndoTree](https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Plugin-Key-Mappings#undotree)
 - [FileType: Markdown](https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Plugin-Key-Mappings#filetype-markdown)
 
+### Abbreviations
+- [Command Abbreviations](https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Abbreviations)
+
 ### Clean up
 - [Uninstall](https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Clean-up#uninstall)
