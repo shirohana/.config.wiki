@@ -12,11 +12,12 @@ Name                                             | Description
 [lifepillar/vim-solarized8][solarized8]          | [Solarized][solarized] with true color support
 
 ### File Navigating
-&nbsp;               | Name                                               | Description
-------               | ----                                               | -----------
-[:memo:][m-fzf]      | [junegunn/fzf.vim][fzf]                            | :mag: fzf & vim & ag
-[:memo:][m-nerdtree] | [scrooloose/nerdtree][nerdtree]                    | :open_file_folder: Tree explorer
-&nbsp;               | [Xuyuanp/nerdtree-git-plugin][nerdtree-git-plugin] | Showing git status in `NERDTree`
+&nbsp;                | Name                                               | Description
+------                | ----                                               | -----------
+[:memo:][m-ctrlspace] | [vim-ctrlspace/vim-ctrlspace][ctrlspace]           | :globe_with_meridians: Vim Space Controller
+[:memo:][m-fzf]       | [junegunn/fzf.vim][fzf]                            | :mag: fzf & vim & ag
+[:memo:][m-nerdtree]  | [scrooloose/nerdtree][nerdtree]                    | :open_file_folder: Tree Explorer
+&nbsp;                | [Xuyuanp/nerdtree-git-plugin][nerdtree-git-plugin] | Showing git status in `NERDTree`
 
 ### Moving & Searching
 &nbsp;                           | Name                                                        | Description
@@ -65,6 +66,7 @@ Vue        | [posva/vim-vue](https://github.com/posva/vim-vue)
 [airline]: https://github.com/vim-airline/vim-airline
 [autopairs]: https://github.com/shirohana/auto-pairs
 [commentary]: https://github.com/tpope/vim-commentary
+[ctrlspace]: https://github.com/vim-ctrlspace/vim-ctrlspace
 [cursorword]: https://github.com/itchyny/vim-cursorword
 [dein]: https://github.com/Shougo/dein.vim
 [easyalign]: https://github.com/junegunn/vim-easy-align
@@ -87,6 +89,7 @@ Vue        | [posva/vim-vue](https://github.com/posva/vim-vue)
 
 [m-autopairs]: https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Plugin-Key-Mappings#autopairs
 [m-commentary]: https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Plugin-Key-Mappings#commentary
+[m-ctrlspace]: https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Plugin-Key-Mappings#ctrlspace
 [m-easyalign]: https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Plugin-Key-Mappings#easyalign
 [m-easymotion]: https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Plugin-Key-Mappings#easymotion---line-navigating
 [m-fzf]: https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Plugin-Key-Mappings#fzf
