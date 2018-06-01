@@ -6,13 +6,6 @@ Alias                            | To
 ⇧                                | <kbd>Shift</kbd> (But we'll still use <kbd>Shift</kbd> because <kbd>⇧</kbd> is unreadable)
 ⌃                                | <kbd>Ctrl</kbd>
 
-### Airline
-| N   | Keystroke        | Action
-| :-: | ---------        | ------
-| v   | <kbd>Opt-1</kbd> | Switch to 1st buffer
-|     | ...              |
-| v   | <kbd>Opt-9</kbd> | Switch to 9th buffer
-
 ### AutoPairs
 | I   | Keystroke     | Action
 | :-: | ---------     | ------
@@ -24,6 +17,17 @@ Alias                            | To
 | v   | v   | v   | <kbd>g</kbd><kbd>c</kbd>             | Toggle comment of lines with {motion}
 | v   |     |     | <kbd>g</kbd><kbd>c</kbd><kbd>c</kbd> | Toggle comment of current line
 | v   |     |     | <kbd>c</kbd><kbd>g</kbd><kbd>c</kbd> | Change adjacent commented lines
+
+### CtrlSpace
+| n   | Keystroke                                    | Action
+| :-: | ---------                                    | ------
+| v   | <kbd>_&lt;LocalLeader&gt;_</kbd><kbd>c</kbd> | Show main menu
+| v   | <kbd>⌃o</kbd>                                | Show listed buffers in current tab
+| v   | <kbd>Opt-w</kbd>                             | Load workspace
+| v   | <kbd>Opt-s</kbd>                             | Save workspace
+| v   | <kbd>Opt-Shift-w</kbd>                       | Create new empty workspace
+| v   | <kbd>Opt-Shift-s</kbd>                       | Save as new workspace
+| v   | <kbd>_&lt;LocalLeader&gt;_</kbd><kbd>=</kbd> | Rename current tab label
 
 ### EasyAlign
 | n   | v   | Keystroke                | Action
@@ -80,7 +84,7 @@ Keystroke                                        | Action
 ### FZF
 | N   | Keystroke        | Action
 | :-: | ---------        | ------
-| v   | <kbd>⌃o</kbd>    | Show opened files
+| v   | <kbd>⌃o</kbd>    | Show buffers (only available when [CtrlSpace](#ctrlspace) disabled)
 | v   | <kbd>⌃p</kbd>    | Show files in `cwd`
 | v   | <kbd>Opt-f</kbd> | Search text in `cwd`
 
@@ -89,6 +93,7 @@ Keystroke                                        | Action
 | :-: | ---------                                                    | ------
 | v   | <kbd>s</kbd><kbd>j</kbd>                                     | Jump to next hunk
 | v   | <kbd>s</kbd><kbd>j</kbd>                                     | Jump to previous hunk
+| v   | <kbd>_&lt;LocalLeader&gt;_</kbd><kbd>s</kbd><kbd>a</kbd>     | Refresh GitGutter signs
 | v   | <kbd>_&lt;LocalLeader&gt;_</kbd><kbd>s</kbd><kbd>s</kbd>     | Stage hunk under cursor
 | v   | <kbd>_&lt;LocalLeader&gt;_</kbd><kbd>s</kbd><kbd>u</kbd>     | Unstage hunk under cursor
 | v   | <kbd>_&lt;LocalLeader&gt;_</kbd><kbd>s</kbd><kbd>r</kbd>     | Undo hunk under cursor
