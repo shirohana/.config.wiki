@@ -33,7 +33,7 @@ Alias                            | To
 | :-: | ---------                               | ------
 | v   | <kbd>Opt-t</kbd>                        | Create new buffer
 | v   | <kbd>_&lt;Leader&gt;_</kbd><kbd>w</kbd> | Save current buffer
-| v   | <kbd>_&lt;Leader&gt;_</kbd><kbd>q</kbd> | Wipe current buffer
+| v   | <kbd>_&lt;Leader&gt;_</kbd><kbd>q</kbd> | Close current buffer (wiped when no other tab contains this buffer)
 | v   | <kbd>Opt-[</kbd>                        | Switch to previous buffer
 | v   | <kbd>Opt-]</kbd>                        | Switch to next buffer
 
@@ -63,6 +63,10 @@ Alias                            | To
 | v   | <kbd>Opt-Shift-q</kbd> | Close current tab
 | v   | <kbd>Opt-Shift-[</kbd> | Switch to previous tab
 | v   | <kbd>Opt-Shift-]</kbd> | Switch to next tab
+| v   | <kbd>Opt-1</kbd>       | Switch to 1st tab
+| v   | <kbd>Opt-2</kbd>       | Switch to 2nd tab
+|     | ...                    |
+| v   | <kbd>Opt-9</kbd>       | Switch to 9th tab
 
 ### Terminal
 | T   | Keystroke     | Action
