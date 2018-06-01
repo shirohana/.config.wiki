@@ -20,9 +20,9 @@
 - [Terminal](https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Key-Mappings#terminal)
 
 ### Plugin Key Mappings
-- [Airline](https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Plugin-Key-Mappings#airline)
 - [AutoPairs](https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Plugin-Key-Mappings#autopairs)
 - [Commentary](https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Plugin-Key-Mappings#commentary)
+- [CtrlSpace](https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Plugin-Key-Mappings#ctrlspace)
 - [EasyAlign](https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Plugin-Key-Mappings#easyalign)
 - [EasyMotion - Line Navigating](https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Plugin-Key-Mappings#easymotion---line-navigating)
 - [EasyMotion - Word Navigating](https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Plugin-Key-Mappings#easymotion---word-navigating)
@@ -39,7 +39,10 @@
 - [FileType: Markdown](https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Plugin-Key-Mappings#filetype-markdown)
 
 ### Commands
+- [Buffer Commands](https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Commands#buffer-commands)
+- [Window Commands](https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Commands#window-commands)
 - [Terminal Commands](https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Commands#terminal-commands)
+- [Plugin Commands](https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Commands#plugin-commands)
 - [Helper Commands](https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Commands#helper-commands)
 
 ### Abbreviations
