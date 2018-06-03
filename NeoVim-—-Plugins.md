@@ -36,6 +36,7 @@ Name                                             | Description
 [:memo:][m-gitgutter]    | [airblade/vim-gitgutter][gitgutter]          | :octocat: Show git diffs and preview changes
 [:memo:][m-multicursors] | [terrtma/vim-multiple-cursors][multicursors] | :dart: Multiple selections
 [:memo:][m-peekaboo]     | [junegunn/vim-peekaboo][peekaboo]            | :eyes: Peeking register
+[:memo:][m-splitjoin]    | [AndrewRadev/splitjoin.vim][splitjoin]       | :hocho: Transform code between multiline and single-line
 [:memo:][m-surround]     | [tpope/vim-surround][surround]               | :coffee: Quoting pairs simple
 [:memo:][m-undotree]     | [mbbill/undotree][undotree]                  | :leftwards_arrow_with_hook: Undo history visualizer
 &nbsp;                   | [ntpeters/vim-better-whitespace][whitespace] | :coffee: Highlight trailing whitespaces and remove them on save
@@ -83,6 +84,7 @@ Vue        | [posva/vim-vue](https://github.com/posva/vim-vue)
 [repeat]: https://github.com/tpope/vim-repeat
 [solarized8]: https://github.com/lifepillar/vim-solarized8
 [solarized]: https://github.com/altercation/vim-colors-solarized
+[splitjoin]: https://github.com/AndrewRadev/splitjoin.vim
 [surround]: https://github.com/tpope/vim-surround
 [undotree]: https://github.com/mbbill/undotree
 [whitespace]: https://github.com/ntpeters/vim-better-whitespace
@@ -100,5 +102,6 @@ Vue        | [posva/vim-vue](https://github.com/posva/vim-vue)
 [m-multicursors]: https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Plugin-Key-Mappings#multiplecursors
 [m-nerdtree]: https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Plugin-Key-Mappings#nerdtree
 [m-peekaboo]: https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Plugin-Key-Mappings#peekaboo
+[m-splitjoin]: https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Plugin-Key-Mappings#splitjoin
 [m-surround]: https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Plugin-Key-Mappings#surround
 [m-undotree]: https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Plugin-Key-Mappings#undotree
