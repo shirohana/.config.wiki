@@ -34,6 +34,7 @@
 - [MultipleCursors](https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Plugin-Key-Mappings#multiplecursors)
 - [NERDTree](https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Plugin-Key-Mappings#nerdtree)
 - [Peekaboo](https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Plugin-Key-Mappings#peekaboo)
+- [SplitJoin](https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Plugin-Key-Mappings#splitjoin)
 - [Surround](https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Plugin-Key-Mappings#surround)
 - [UndoTree](https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Plugin-Key-Mappings#undotree)
 - [FileType: Markdown](https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Plugin-Key-Mappings#filetype-markdown)
