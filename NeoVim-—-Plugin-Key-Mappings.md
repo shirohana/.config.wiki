@@ -130,6 +130,12 @@ Keystroke                                        | Action
 |     |     | v   | <kbd>"</kbd>  | Peek register and do
 |     | v   |     | <kbd>⌃r</kbd> | Peek register and paste selected
 
+### SplitJoin
+| N   | Keystroke                | Action
+| :-: | ---------                | ------
+| v   | <kbd>g</kbd><kbd>S</kbd> | Split oneline into multiple lines
+| v   | <kbd>g</kbd><kbd>J</kbd> | Join multiple lines into oneline
+
 ### Surround
 | N   | V   | Keystroke                            | Action
 | :-: | :-: | ---------                            | ------
