@@ -48,6 +48,7 @@
 
 ### Abbreviations
 - [Command Abbreviations](https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Abbreviations#command-abbreviations)
+- [Plugin Abbreviations](https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Abbreviations#plugin-abbreviations)
 
 ### Clean up
 - [Uninstall](https://github.com/shirohana/environment/wiki/NeoVim-%E2%80%94-Clean-up#uninstall)
