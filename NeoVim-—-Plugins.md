@@ -51,6 +51,7 @@ Language   | Repo
 --------   | ----
 CSS3       | [hail2u/vim-css3-syntax](https://github.com/hail2u/vim-css3-syntax)
 &nbsp;     | [ap/vim-css-color](https://github.com/ap/vim-css-color)
+Docker     | [ekalinin/Dockerfile.vim](https://github.com/ekalinin/Dockerfile.vim)
 HTML5      | [othree/html5.vim](https://github.com/othree/html5.vim)
 JavaScript | [pangloss/vim-javascript](https://github.com/pangloss/vim-javascript)
 &nbsp;     | [gavocanov/vim-js-indent](https://github.com/gavocanov/vim-js-indent)
