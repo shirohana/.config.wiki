@@ -75,6 +75,7 @@ Vue        | [posva/vim-vue](https://github.com/posva/vim-vue)
 [dein]: https://github.com/Shougo/dein.vim
 [easyalign]: https://github.com/junegunn/vim-easy-align
 [easymotion]: https://github.com/easymotion/vim-easymotion
+[editorconfig]: https://github.com/editorconfig/editorconfig-vim
 [fzf]: https://github.com/junegunn/fzf.vim
 [gitgutter]: https://github.com/airblade/vim-gitgutter
 [incsearch-easymotion]: https://github.com/haya14busa/incsearch-easymotion.vim
